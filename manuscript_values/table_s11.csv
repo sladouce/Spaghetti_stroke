@@ -1,0 +1,11 @@
+Patient,Measure,"t, all 21","t, range over omissions",Largest q,Omissions with q < .05
+Patient 2,Mean gaze laterality,−4.15,−4.68 to −4.04,.003,21 of 21
+Patient 2,Left region,7.01,6.83 to 7.83,< .001,21 of 21
+Patient 2,Central region,−3.43,−3.87 to −3.34,.010,21 of 21
+Patient 2,Laterality index,6.51,6.33 to 7.51,< .001,21 of 21
+Patient 2,Median gaze laterality,−4.26,−4.88 to −4.14,.002,21 of 21
+Patient 3,Mean gaze laterality,4.45,4.32 to 4.82,.002,21 of 21
+Patient 3,Central region,−4.02,−4.52 to −3.91,.003,21 of 21
+Patient 3,Right region,7.19,7.00 to 8.48,< .001,21 of 21
+Patient 3,Laterality index,−6.62,−7.38 to −6.44,< .001,21 of 21
+Patient 3,Median gaze laterality,5.32,5.17 to 5.84,< .001,21 of 21

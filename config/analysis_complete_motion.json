@@ -1,0 +1,45 @@
+{
+  "data_dir": "data",
+  "results_dir": "results/complete_motion",
+  "analysis_ready_dir": "results/complete_motion/features",
+  "normative_group": "comparison",
+  "patient_group": "patient",
+  "patients": [
+    "Patient 1",
+    "Patient 2",
+    "Patient 3",
+    "Patient 4"
+  ],
+  "excluded_controls": [
+    "C03",
+    "C06"
+  ],
+  "expected_normative_n": 19,
+  "object_categories": [
+    "background",
+    "glass",
+    "grinder",
+    "plate"
+  ],
+  "object_laterality": {
+    "left": "grinder",
+    "right": "glass"
+  },
+  "pixels_to_degrees": 0.0587,
+  "gaze_limit_degrees": 47.5,
+  "gaze_central_half_width_degrees": 10.0,
+  "stale_plate_threshold_s": 5.0,
+  "heatmap_y_min_pixels": -1200.0,
+  "heatmap_y_max_pixels": 1000.0,
+  "heatmap_bins_x": 240,
+  "heatmap_bins_y": 240,
+  "heatmap_smoothing_sigma_bins": 4.0,
+  "density_bins": 300,
+  "density_smoothing_sigma_bins": 2.5,
+  "fdr_alpha": 0.05,
+  "random_seed": 42,
+  "excluded_control_reasons": {
+    "C03": "no trunk motion sensor recorded",
+    "C06": "no head motion sensor recorded"
+  }
+}

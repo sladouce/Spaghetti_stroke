@@ -1,0 +1,22 @@
+Participant,Gaze samples (n),Drift (°/100 s),t (df),p,q
+"All gaze samples (comparison sample, n = 21: M = 0.21, SD = 1.19, range −1.78 to 3.98)",,,,,
+Patient 1,"10,718",−0.26,−0.38 (20),.708,.948
+Patient 2,"6,357",−3.51,−3.05 (20),.006,.025
+Patient 3,"10,415",0.13,−0.07 (20),.948,.948
+Patient 4,"12,702",−0.11,−0.26 (20),.800,.948
+"Gaze within the bounding box of the plate (comparison sample, n = 21: M = −0.15, SD = 0.80, range −2.04 to 1.29)",,,,,
+Patient 1,"9,016",−0.09,0.07 (20),.944,–
+Patient 2,"3,145",−3.83,−4.52 (20),< .001,–
+Patient 3,"7,718",−0.48,−0.40 (20),.691,–
+Patient 4,"1,891",−0.29,−0.17 (20),.870,–
+"Gaze within the bounding box of the glass (comparison sample, n = 18: M = −0.09, SD = 0.58, range −1.24 to 0.62)",,,,,
+Patient 3,123,1.80,3.18 (17),.006,–
+Patient 4,101,−4.96,−8.19 (17),< .001,–
+"Gaze within the bounding box of the grinder (comparison sample, n = 17: M = −0.78, SD = 1.52, range −3.04 to 1.77)",,,,,
+Patient 2,604,2.21,1.91 (16),.074,–
+Patient 4,135,3.12,2.50 (16),.024,–
+"Gaze outside all bounding boxes (comparison sample, n = 21: M = 0.13, SD = 2.45, range −2.91 to 7.72)",,,,,
+Patient 1,"1,577",−1.24,−0.55 (20),.591,–
+Patient 2,"2,593",−3.96,−1.63 (20),.119,–
+Patient 3,"2,556",1.76,0.65 (20),.522,–
+Patient 4,"10,575",−0.08,−0.08 (20),.937,–

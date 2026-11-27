@@ -1,0 +1,68 @@
+{
+  "baseline_scenario": "primary_definition",
+  "spatial_gaze_scenarios": [
+    {
+      "scenario": "primary_definition",
+      "description": "Primary conversion and inclusive +/-47.5-degree outer and +/-10-degree central boundaries.",
+      "pixels_to_degrees": null,
+      "gaze_limit_degrees": null,
+      "central_half_width_degrees": null,
+      "include_outer_boundary": true,
+      "include_central_boundary": true
+    },
+    {
+      "scenario": "strict_boundary_assignment",
+      "description": "Exclude samples exactly on the outer boundary and assign samples exactly on a central boundary to a lateral region.",
+      "pixels_to_degrees": null,
+      "gaze_limit_degrees": null,
+      "central_half_width_degrees": null,
+      "include_outer_boundary": false,
+      "include_central_boundary": false
+    },
+    {
+      "scenario": "central_7_5_degrees",
+      "description": "Narrower central region (+/-7.5 degrees) with the primary outer window and scale.",
+      "pixels_to_degrees": null,
+      "gaze_limit_degrees": null,
+      "central_half_width_degrees": 7.5,
+      "include_outer_boundary": true,
+      "include_central_boundary": true
+    },
+    {
+      "scenario": "central_12_5_degrees",
+      "description": "Wider central region (+/-12.5 degrees) with the primary outer window and scale.",
+      "pixels_to_degrees": null,
+      "gaze_limit_degrees": null,
+      "central_half_width_degrees": 12.5,
+      "include_outer_boundary": true,
+      "include_central_boundary": true
+    },
+    {
+      "scenario": "outer_40_degrees",
+      "description": "More conservative +/-40-degree horizontal analysis window with the primary central boundary and scale.",
+      "pixels_to_degrees": null,
+      "gaze_limit_degrees": 40.0,
+      "central_half_width_degrees": null,
+      "include_outer_boundary": true,
+      "include_central_boundary": true
+    },
+    {
+      "scenario": "outer_45_degrees",
+      "description": "More conservative +/-45-degree horizontal analysis window with the primary central boundary and scale.",
+      "pixels_to_degrees": null,
+      "gaze_limit_degrees": 45.0,
+      "central_half_width_degrees": null,
+      "include_outer_boundary": true,
+      "include_central_boundary": true
+    },
+    {
+      "scenario": "linear_95_degrees_over_1920_pixels",
+      "description": "Alternative constant scale of 95/1920 degrees per pixel, retaining the primary angular boundaries.",
+      "pixels_to_degrees": 0.0494791666666667,
+      "gaze_limit_degrees": null,
+      "central_half_width_degrees": null,
+      "include_outer_boundary": true,
+      "include_central_boundary": true
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Patient,Valid gaze (%),Gaps (n),Median gap (s),95th percentile (s),Longest gap (s),Gaps > 1 s (n)
+Patient 1,98.5,93,0.020,0.18,2.68,2
+Patient 2,93.4,445,0.030,0.14,1.75,1
+Patient 3,98.0,178,0.030,0.20,0.57,0
+Patient 4,92.2,"1,655",0.020,0.10,0.92,0

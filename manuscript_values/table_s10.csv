@@ -1,0 +1,11 @@
+Patient,Measure,Observed value,q,Offset at which q ≥ .05 (°)
+Patient 2,Mean gaze laterality,−7.7°,.002,2.5
+Patient 2,Left region,36.8%,< .001,3.9
+Patient 2,Central region,61.6%,.008,0.8
+Patient 2,Laterality index,0.352,< .001,4.4
+Patient 2,Median gaze laterality,−7.7°,.002,2.6
+Patient 3,Mean gaze laterality,+7.0°,.001,3.0
+Patient 3,Central region,57.9%,.002,2.1
+Patient 3,Right region,39.1%,< .001,4.1
+Patient 3,Laterality index,−0.361,< .001,3.9
+Patient 3,Median gaze laterality,+7.9°,< .001,4.3

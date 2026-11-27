@@ -1,0 +1,9 @@
+Measure,Mean,SD,Range,Skewness,Shapiro–Wilk p
+Mean gaze laterality (°),−0.6,1.7,−4.0 to 2.4,−0.27,.533
+Median gaze laterality (°),−0.8,1.6,−4.2 to 1.9,−0.46,.608
+SD of gaze laterality (°),8.5,1.9,6.0 to 13.1,0.80,.280
+Interquartile range (°),7.1,1.9,4.1 to 10.4,0.10,.555
+Left-region proportion,0.082,0.040,0.027 to 0.164,0.84,.055
+Central-region proportion,0.834,0.062,0.709 to 0.939,−0.38,.877
+Right-region proportion,0.084,0.042,0.030 to 0.183,0.73,.137
+Laterality index,−0.002,0.053,−0.075 to 0.117,0.60,.206

@@ -1,0 +1,8 @@
+Definition,Central region,Analysis window,Scale (°/pixel),Boundary gaze samples,Corrected findings retained
+Primary definition,±10°,±47.5°,0.0587,Included,10 of 10
+Boundary gaze samples excluded or assigned laterally,±10°,±47.5°,0.0587,Excluded,10 of 10
+Narrower central region,±7.5°,±47.5°,0.0587,Included,10 of 10
+Wider central region,±12.5°,±47.5°,0.0587,Included,9 of 10
+Narrower analysis window,±10°,±40°,0.0587,Included,10 of 10
+Narrower analysis window,±10°,±45°,0.0587,Included,10 of 10
+Alternative pixel-to-degree conversion,±10°,±47.5°,0.0495,Included,9 of 10
