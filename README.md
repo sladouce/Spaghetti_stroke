@@ -1,6 +1,6 @@
 # Gaze laterality during an everyday meal after stroke: replication package
 
-Data and code to reproduce the analyses, tables and figures of the article *Wearable eye tracking during an everyday meal shows heterogeneous gaze profiles in chronic stroke survivors*.
+Data and code to reproduce the analyses, tables and figures of the article *Wearable eye tracking during an everyday meal can reveal lateral gaze biases undetected by cognitive screening: a single-case series in chronic stroke*.
 
 Four chronic stroke survivors (Patients 1–4) and 21 older adults (the comparison sample, C01–C21) ate a plate of spaghetti while wearing eye-tracking glasses and motion sensors. A computer-vision model located the plate in the video of the glasses' scene camera, so gaze could be expressed relative to the plate centre. Gaze laterality is the horizontal displacement of gaze from the plate centre, in degrees of visual angle. Because the scene camera turns with the head, gaze laterality is also divided into the position of the eyes in the head and the direction of the head relative to the plate. Each patient is compared with the comparison sample using single-case statistics (Crawford–Howell test, Benjamini–Hochberg correction).
 
